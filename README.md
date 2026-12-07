@@ -2,6 +2,10 @@
 
 # Laravel Go LGPD Vendors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-vendors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-vendors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-vendors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-vendors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-lgpd-vendors?style=flat-square)](LICENSE.md)
+
 LGPD vendor register for [Laravel for Go](https://go.laravel.com): the third parties you share personal data with, their data processing agreements (DPA), international transfers (art. 33), periodic reviews and offboarding (art. 16). `Issues` tells what each vendor still owes.
 
 Go port of [jeffersongoncalves/laravel-lgpd-vendors](https://github.com/jeffersongoncalves/laravel-lgpd-vendors).
